@@ -4,3 +4,4 @@ jinja2
 phonenumbers
 httpx
 qrcode
+dnspython
