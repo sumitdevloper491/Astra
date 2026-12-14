@@ -1,0 +1,24 @@
+GitHub|https://github.com/{u}|Not Found
+GitLab|https://gitlab.com/{u}|Not Found
+Reddit|https://reddit.com/user/{u}|not found
+Instagram|https://instagram.com/{u}|Sorry, this page
+Twitter|https://x.com/{u}|doesn't exist
+Pinterest|https://pinterest.com/{u}|not found
+Telegram|https://t.me/{u}|preview
+Medium|https://medium.com/@{u}|Not Found
+Dev.to|https://dev.to/{u}|not found
+HackerNews|https://news.ycombinator.com/user?id={u}|No such user
+Behance|https://behance.net/{u}|Not Found
+Dribbble|https://dribbble.com/{u}|not found
+Flickr|https://flickr.com/people/{u}|not found
+Keybase|https://keybase.io/{u}|not found
+Steam|https://steamcommunity.com/id/{u}|not found
+Twitch|https://twitch.tv/{u}|not found
+SoundCloud|https://soundcloud.com/{u}|not found
+Vimeo|https://vimeo.com/{u}|not found
+Bitbucket|https://bitbucket.org/{u}|not found
+Kaggle|https://kaggle.com/{u}|not found
+Replit|https://replit.com/@{u}|not found
+Mastodon.social|https://mastodon.social/@{u}|not found
+AboutMe|https://about.me/{u}|not found
+Gravatar|https://gravatar.com/{u}|not found
